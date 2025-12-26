@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe.Inn | Premium Homestay Rentals</title>
+    <meta name="description" content="Modern, luxury homestays in Guwahati. 1RK, 1BHK, & 2BHK rentals for couples, families, and events.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.jpg" alt="Vibe.Inn Logo">
+            </div>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#about">The Experience</a></li>
+                    <li><a href="#rooms">Residences</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+                <a href="#" onclick="openWhatsApp('General Inquiry')" class="btn-primary">Book Your Stay</a>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-menu">
+        <div class="mobile-header">
+            <span class="close-menu">&times;</span>
+        </div>
+        <div class="mobile-links">
+            <a href="#about">The Experience</a>
+            <a href="#rooms">Residences</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+    </div>
+
+    <header class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('room6.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-up">
+            <span class="eyebrow">Guwahati, Assam</span>
+            <h1>Sanctuary in the City</h1>
+            <p>Curated homestays designed for comfort, privacy, and style.</p>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="openWhatsApp('General Inquiry')">Check Availability</button>
+                <a href="#rooms" class="btn-secondary">View Residences</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="marquee-wrapper">
+        <div class="marquee-content">
+            <span>Beltola</span> <span class="dot">•</span>
+            <span>Guwahati Club</span> <span class="dot">•</span>
+            <span>Zoo Road</span> <span class="dot">•</span>
+            <span>Bhangagarh GS Road</span> <span class="dot">•</span>
+            <span>Downtown</span> <span class="dot">•</span>
+            <span>Beltola</span> <span class="dot">•</span>
+            <span>Guwahati Club</span> <span class="dot">•</span>
+            <span>Zoo Road</span> <span class="dot">•</span>
+            <span>Bhangagarh GS Road</span> <span class="dot">•</span>
+            <span>Downtown</span>
+        </div>
+    </div>
+
+    <section id="about" class="section-padding">
+        <div class="container narrow-container">
+            <div class="text-center mb-large">
+                <span class="section-tag">Our Concept</span>
+                <h2>More Than Just a Stay</h2>
+                <div class="separator"></div>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card scroll-reveal">
+                    <div class="icon-circle"><i class="fas fa-heart"></i></div>
+                    <h3>For Couples</h3>
+                    <p>Intimate, secure spaces designed for privacy and romantic getaways.</p>
+                </div>
+                <div class="feature-card scroll-reveal delay-1">
+                    <div class="icon-circle"><i class="fas fa-champagne-glasses"></i></div>
+                    <h3>Events & Parties</h3>
+                    <p>Select properties optimized for house parties and celebrations.</p>
+                </div>
+                <div class="feature-card scroll-reveal delay-2">
+                    <div class="icon-circle"><i class="fas fa-child-reaching"></i></div>
+                    <h3>For Families</h3>
+                    <p>Safe, fully-equipped homes that offer the convenience of a hotel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="bg-light section-padding">
+        <div class="container">
+            <div class="section-header-flex">
+                <div>
+                    <span class="section-tag">Accommodations</span>
+                    <h2>The Collection</h2>
+                </div>
+                <p class="header-desc">Choose from our range of meticulously designed spaces.</p>
+            </div>
+
+            <div class="rooms-list">
+                <div class="room-item scroll-reveal">
+                    <div class="room-image">
+                        <img src="room1.jpg" alt="1RK Studio">
+                    </div>
+                    <div class="room-info">
+                        <span class="room-type">Studio</span>
+                        <h3>The Cozy 1RK</h3>
+                        <p>A compact masterpiece of design. Perfect for solo travelers or couples looking for a smart, modern stay with all essentials.</p>
+                        <ul class="room-specs">
+                            <li><i class="fas fa-wifi"></i> WiFi</li>
+                            <li><i class="fas fa-tv"></i> Smart TV</li>
+                            <li><i class="fas fa-snowflake"></i> AC</li>
+                        </ul>
+                        <div class="room-action">
+                            <button onclick="openWhatsApp('1RK Studio')" class="link-btn">Book This Space <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-item reverse scroll-reveal">
+                    <div class="room-image">
+                        <img src="room3.jpg" alt="1BHK Suite">
+                    </div>
+                    <div class="room-info">
+                        <span class="room-type">Suite</span>
+                        <h3>The Executive 1BHK</h3>
+                        <p>Enjoy the luxury of space with a separate living area and bedroom. Ideal for extended stays and small families.</p>
+                        <ul class="room-specs">
+                            <li><i class="fas fa-couch"></i> Living Room</li>
+                            <li><i class="fas fa-kitchen-set"></i> Kitchenette</li>
+                            <li><i class="fas fa-bed"></i> King Bed</li>
+                        </ul>
+                        <div class="room-action">
+                            <button onclick="openWhatsApp('1BHK Suite')" class="link-btn">Book This Space <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="room-item scroll-reveal">
+                    <div class="room-image">
+                        <img src="room7.jpg" alt="2BHK Luxury">
+                    </div>
+                    <div class="room-info">
+                        <span class="room-type">Residence</span>
+                        <h3>The Premium 2BHK</h3>
+                        <p>Our flagship offering. Expansive layouts, premium mood lighting, and party-friendly vibes for the ultimate group experience.</p>
+                        <ul class="room-specs">
+                            <li><i class="fas fa-users"></i> Party Friendly</li>
+                            <li><i class="fas fa-music"></i> Audio System</li>
+                            <li><i class="fas fa-city"></i> Views</li>
+                        </ul>
+                        <div class="room-action">
+                            <button onclick="openWhatsApp('2BHK Residence')" class="link-btn">Book This Space <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="amenities" class="section-padding">
+        <div class="container">
+            <div class="amenities-wrapper">
+                <div class="amenities-text">
+                    <span class="section-tag">Everything You Need</span>
+                    <h2>Curated Amenities</h2>
+                    <p>We provide hotel-grade facilities with the warmth of a home. Every detail is handled so you can relax.</p>
+                    <a href="#" onclick="openWhatsApp('General Inquiry')" class="btn-outline">Inquire Now</a>
+                </div>
+                <div class="amenities-grid-modern">
+                    <div class="am-box">
+                        <i class="fas fa-wifi"></i>
+                        <span>High-Speed WiFi</span>
+                    </div>
+                    <div class="am-box">
+                        <i class="fas fa-shield-cat"></i>
+                        <span>Secure Premises</span>
+                    </div>
+                    <div class="am-box">
+                        <i class="fas fa-pump-soap"></i>
+                        <span>Premium Hygiene</span>
+                    </div>
+                    <div class="am-box">
+                        <i class="fas fa-fire-burner"></i>
+                        <span>Fully Equipped Kitchen</span>
+                    </div>
+                    <div class="am-box">
+                        <i class="fas fa-temperature-arrow-down"></i>
+                        <span>Climate Control</span>
+                    </div>
+                    <div class="am-box">
+                        <i class="fas fa-car"></i>
+                        <span>Free Parking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header text-center text-white mb-large">
+                <span class="section-tag tag-light">Visuals</span>
+                <h2 class="text-white">A Glimpse Inside</h2>
+            </div>
+            
+            <div class="gallery-grid-modern">
+                <div class="g-item g-wide"><img src="room6.jpg" alt="Bedroom Wide"></div>
+                <div class="g-item"><img src="room5.jpg" alt="Kitchen"></div>
+                <div class="g-item"><img src="room4.jpg" alt="Bathroom"></div>
+                <div class="g-item"><img src="room8.jpg" alt="Decor Lamp"></div>
+                <div class="g-item"><img src="room2.jpg" alt="Room View"></div>
+                <div class="g-item g-wide"><img src="room1.jpg" alt="Studio Wide"></div>
+            </div>
+            
+            <div class="text-center mt-medium">
+                <a href="https://www.instagram.com/vibe.inn_stay/?hl=en" target="_blank" class="btn-text-white">View More on Instagram <i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>Vibe.Inn</h3>
+                    <p>Modern hospitality in the heart of Guwahati.</p>
+                </div>
+                <div class="footer-nav">
+                    <a href="#home">Home</a>
+                    <a href="#rooms">Stays</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#" onclick="openWhatsApp('Support')">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/vibe.inn_stay/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="#" onclick="openWhatsApp('Footer')"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Vibe.Inn. All rights reserved.</p>
+                <p>Designed for Luxury.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
